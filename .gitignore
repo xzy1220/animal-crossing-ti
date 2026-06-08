@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.cjs
+*.log
+.DS_Store
+images/
+七龙珠/
+bgm/
+*.mp3
+8d4d69ec30e0059b445fbce7e683fda8.png
+73c64d71af0f8480672776c3d1bfa469.png
